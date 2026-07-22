@@ -44,8 +44,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=indahcs&theme=tokyonight&layout=compact" height="180em" />
-  <img src="https://github-readme-stats.vercel.app/api?username=indahcs&show_icons=true&theme=tokyonight" height="180em" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=indahcs&theme=tokyonight&layout=compact" height="180em" />
+  <img src="https://github-stats-extended.vercel.app/api?username=indahcs&show_icons=true&theme=tokyonight" height="180em" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=indahcs&theme=tokyonight" height="180em" />
